@@ -1,0 +1,28 @@
+import ast
+
+SYMBOLS: dict[type[ast.AST], str] = {
+    ast.Eq: "==",
+    ast.Is: "==",
+    ast.NotEq: "!=",
+    ast.Mult: "*",
+    ast.Add: "+",
+    ast.Sub: "-",
+    ast.Div: "/",
+    ast.FloorDiv: "/",
+    ast.Mod: "%",
+    ast.Lt: "<",
+    ast.Gt: ">",
+    ast.GtE: ">=",
+    ast.LtE: "<=",
+    ast.LShift: "<<",
+    ast.RShift: ">>",
+    ast.BitXor: "^",
+    ast.BitOr: "|",
+    ast.BitAnd: "&",
+    ast.Not: "!",
+    ast.IsNot: "!=",
+    ast.USub: "-",
+    ast.And: "&&",
+    ast.Or: "||",
+    ast.In: "in",
+}
